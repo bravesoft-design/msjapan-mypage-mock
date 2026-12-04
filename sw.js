@@ -1,4 +1,4 @@
-// MS-Japan マイページ A〜D案 — 暗号化ファイルを復号して返す Service Worker（build mx8d4c0i）
+// MS-Japan マイページ A〜D案 — 暗号化ファイルを復号して返す Service Worker（build mx8d5yro）
 const SALT = "U1d1Ab+jNO4W+cDZWnLVSw==";
 const KEY_URL = "./__key__";
 const TYPES = { html:"text/html; charset=utf-8", js:"text/javascript; charset=utf-8", mjs:"text/javascript; charset=utf-8",
